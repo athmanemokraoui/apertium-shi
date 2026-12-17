@@ -1,0 +1,10 @@
+Alphabet
+  a b c d e f g h i j k l m n o p q r s t u v w x y z
+  č ḍ ɛ ɣ ǧ ḥ ṛ ṣ ṭ ẓ
+  A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+  Č Ḍ Ɛ Ɣ Ǧ Ḥ Ṛ Ṣ Ṭ Ẓ
+  %- ;
+
+Rules
+"Identity placeholder"
+a:a <=> _ ;

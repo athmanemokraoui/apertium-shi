@@ -1,0 +1,20 @@
+# apertium-shi — Tashelhit / Tachelhit morphological lexicon (shi_Latn)
+# Standard: amazigh-tagset-v1.md
+#   Verbs & clitics: <pers><nb><genre>
+#   Nouns:           <genre><nb><état>
+#   Negation:        <pret_neg> (negative preterite) vs <neg> (negation particle/pp)
+
+PATTERNS
+Punctuation
+
+LEXICON Punctuation
+.<sent>:.
+?<sent>:?
+!<sent>:!
+,<cm>:,
+\:<sent>:\:
+\;<sent>:\;
+(<lpar>:(
+)<rpar>:)
+«<lquot>:«
+»<rquot>:»

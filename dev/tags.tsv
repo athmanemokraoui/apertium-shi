@@ -1,0 +1,31 @@
+tag	category	notes
+vblex	pos	lexical verb
+n	pos	noun
+adj	pos	adjective
+adv	pos	adverb
+pr	pos	preposition
+prn	pos	pronoun
+prt	pos	particle
+sent	pos	sentence punctuation
+cm	pos	comma
+m	gen	masculine
+f	gen	feminine
+sg	num	singular
+pl	num	plural
+free	state	état libre (EL)
+ann	state	état d'annexion (EA)
+p1	pers	1st person
+p2	pers	2nd person
+p3	pers	3rd person
+prs	tense	aorist
+impf	tense	intensive aorist
+past	tense	preterite
+pret_neg	tense	negative preterite (amazigh-tagset-v1)
+neg	pol	negation particle/participle
+imp	mood	imperative
+obj	clitic	direct object clitic
+iobj	clitic	indirect object clitic
+px	clitic	possessive suffix
+dir	clitic	directional clitic
+prox	deixis	proximal (-d)
+dist	deixis	distal (-n / -nni)

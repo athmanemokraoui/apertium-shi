@@ -1,0 +1,10 @@
+DELIMITERS = "<.>" "<!>" "<?>" "<:>" "<;>" ;
+SOFT-DELIMITERS = "<,>" ;
+
+SETS
+LIST VERB = vblex vbser vbmod ;
+LIST NOUN = n ;
+LIST PRN = prn ;
+
+SECTION
+# Add verified Tashelhit disambiguation rules here.

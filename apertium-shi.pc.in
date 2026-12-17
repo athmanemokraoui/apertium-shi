@@ -1,0 +1,9 @@
+prefix=@prefix@
+exec_prefix=@exec_prefix@
+datarootdir=@datarootdir@
+datadir=@datadir@
+srcdir=@abs_top_srcdir@
+
+Name: apertium-shi
+Description: Monolingual Apertium language data for Tashelhit (Tachelhit)
+Version: @PACKAGE_VERSION@
