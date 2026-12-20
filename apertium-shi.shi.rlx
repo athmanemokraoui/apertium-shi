@@ -5,6 +5,11 @@ SETS
 LIST VERB = vblex vbser vbmod ;
 LIST NOUN = n ;
 LIST PRN = prn ;
+LIST PR = pr ;
+LIST PRT = prt ;
+LIST IMPF = impf ;
 
 SECTION
-# Add verified Tashelhit disambiguation rules here.
+# Disambiguate "ar": preposition ("until") before a noun, imperfective preverb before a verb
+SELECT (pr) IF (0 ("ar")) (1 NOUN) ;
+SELECT (prt impf) IF (0 ("ar")) (1 VERB) ;
