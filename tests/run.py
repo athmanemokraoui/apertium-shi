@@ -93,6 +93,15 @@ MORPH_TESTS = [
     ("id", "^id/id<prt><pl>$"),
     ("Tom", "^Tom/Tom<np><ant><m><sg>$"),
     ("Mari", "^Mari/Mari<np><ant><f><sg>$"),
+    # Batch 4: participles, attested nouns, adverbs, mas
+    ("gan", "^gan/g<vblex><past><p3><pl><m>$"),
+    ("igan", "^igan/g<vblex><past><ptcp>$"),
+    ("illan", "^illan/ili<vblex><past><ptcp>$"),
+    ("tizi", "^tizi/tizi<n><f><sg><free>$"),
+    ("ass", "^ass/ass<n><m><sg><free>$"),
+    ("daɣ", "^daɣ/daɣ<adv>$"),
+    ("yad", "^yad/yad<adv>$"),
+    ("mas", "^mas/mas<prn><itg>$"),
 ]
 
 DISAM_TESTS = [
