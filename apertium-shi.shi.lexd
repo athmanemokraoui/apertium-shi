@@ -59,4 +59,20 @@ nttat<prn><pers><p3><sg><f>:nttat    # she
 nkni<prn><pers><p1><pl>:nkni         # we
 knni<prn><pers><p2><pl><m>:knni      # you (m.pl)
 knninti<prn><pers><p2><pl><f>:knninti # you (f.pl)
-ntni<prn><pers><p3><pl><m>:ntni      # they (m.pl)
+ntni<prn><pers><p3><pl><m>:ntni
+nttnti<prn><pers><p3><pl><f>:nttnti      # they (m.pl)
+
+LEXICON Nouns
+# Verified Tashelhit core nouns (EL=<free>, EA=<ann>), order: <gen><nb><state>
+# Sources: Wiktionary/Kaikki, IRCAM, Bensoukas (Asinag n°10)
+argaz<n><m><sg><free>:argaz
+argaz<n><m><sg><ann>:urgaz
+argaz<n><m><pl><free>:irgazn
+tamɣart<n><f><sg><free>:tamɣart
+tamɣart<n><f><sg><ann>:tmɣart
+tamɣart<n><f><pl><free>:timɣarin
+afus<n><m><sg><free>:afus
+afus<n><m><sg><ann>:ufus
+afus<n><m><pl><free>:ifassn
+tigmmi<n><f><sg><free>:tigmmi
+tigmmi<n><f><sg><ann>:tgmmi
