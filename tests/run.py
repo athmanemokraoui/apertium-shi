@@ -102,6 +102,12 @@ MORPH_TESTS = [
     ("daɣ", "^daɣ/daɣ<adv>$"),
     ("yad", "^yad/yad<adv>$"),
     ("mas", "^mas/mas<prn><itg>$"),
+    # Batch 5: crossing 50% coverage
+    ("iqqan", "^iqqan/iqqan<vblex><past><p3><sg><m>$"),
+    ("tskrt", "^tskrt/skr<vblex><past><p2><sg>$"),
+    ("aylliɣ", "^aylliɣ/aylliɣ<cnjsub>$"),
+    ("zun", "^zun/zun<pr>$"),
+    ("ka", "^ka/ka<adv>$"),
 ]
 
 DISAM_TESTS = [

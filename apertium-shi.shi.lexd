@@ -45,6 +45,7 @@ rad<prt><fut>:rad # future preverb (Chaker 1997)
 ar<prt><impf>:ar  # durative / imperfective preverb
 
 LEXICON Prepositions
+zun<pr>:zun
 d<pr>:d            # with, in the company of
 dar<pr>:dar        # at, by
 ddu<pr>:ddu        # beneath, under
@@ -94,6 +95,8 @@ tigmmi<n><f><sg><ann>:tgmmi
 LEXICON Verbs
 # Verified Tashelhit core verb forms (order: <tense><pers><nb><gen>)
 # Sources: IRCAM (nouvel-gram-amazigh.pdf), de.wikipedia.org/wiki/Taschelhit, Tatoeba shi
+iqqan<vblex><past><p3><sg><m>:iqqan
+skr<vblex><past><p2><sg>:tskrt
 g<vblex><past><p3><pl><m>:gan
 g<vblex><past><ptcp>:igan
 ili<vblex><past><ptcp>:illan
@@ -119,6 +122,7 @@ g<vblex><past><p2><sg>:tgit
 skr<vblex><past><p1><sg>:skrɣ
 
 LEXICON Subordinators
+aylliɣ<cnjsub>:aylliɣ
 mas<prn><itg>:mas
 is<cnjsub>:is
 iɣ<cnjsub>:iɣ
@@ -145,6 +149,7 @@ nns<prn><px><p3><sg>:nns
 nnm<prn><px><p2><sg><f>:nnm
 
 LEXICON Adverbs
+ka<adv>:ka
 daɣ<adv>:daɣ
 yad<adv>:yad
 bahra<adv>:bahra
