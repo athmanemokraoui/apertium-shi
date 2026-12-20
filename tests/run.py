@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+import subprocess
+import sys
+
+MORPH_TESTS = [
+    # Particles
+    ("ur", "^ur/ur<prt><neg>$"),
+    ("ad", "^ad/ad<prt><irr>$"),
+    ("rad", "^rad/rad<prt><fut>$"),
+    ("ar", "^ar/ar<pr>/ar<prt><impf>$"),
+    # Prepositions (short forms)
+    ("d", "^d/d<pr>$"),
+    ("dar", "^dar/dar<pr>$"),
+    ("ddu", "^ddu/ddu<pr>$"),
+    ("f", "^f/f<pr>$"),
+    ("gr", "^gr/gr<pr>$"),
+    ("ɣ", "^ɣ/ɣ<pr>$"),
+    ("i", "^i/i<pr>$"),
+    ("n", "^n/n<pr>$"),
+    ("nnig", "^nnig/nnig<pr>$"),
+    ("s", "^s/s<pr>$"),
+    ("zɣ", "^zɣ/zɣ<pr>$"),
+    # Independent pronouns
+    ("nkki", "^nkki/nkki<prn><pers><p1><sg>$"),
+    ("kyyi", "^kyyi/kyyi<prn><pers><p2><sg><m>$"),
+    ("kmmi", "^kmmi/kmmi<prn><pers><p2><sg><f>$"),
+    ("ntta", "^ntta/ntta<prn><pers><p3><sg><m>$"),
+    ("nttat", "^nttat/nttat<prn><pers><p3><sg><f>$"),
+    ("nkni", "^nkni/nkni<prn><pers><p1><pl>$"),
+    ("knni", "^knni/knni<prn><pers><p2><pl><m>$"),
+    ("knninti", "^knninti/knninti<prn><pers><p2><pl><f>$"),
+    ("ntni", "^ntni/ntni<prn><pers><p3><pl><m>$"),
+    ("nttnti", "^nttnti/nttnti<prn><pers><p3><pl><f>$"),
+    # Core nouns (EL=<free>, EA=<ann>)
+    ("argaz", "^argaz/argaz<n><m><sg><free>$"),
+    ("urgaz", "^urgaz/argaz<n><m><sg><ann>$"),
+    ("irgazn", "^irgazn/argaz<n><m><pl><free>$"),
+    ("tamɣart", "^tamɣart/tamɣart<n><f><sg><free>$"),
+    ("tmɣart", "^tmɣart/tamɣart<n><f><sg><ann>$"),
+    ("timɣarin", "^timɣarin/tamɣart<n><f><pl><free>$"),
+    ("afus", "^afus/afus<n><m><sg><free>$"),
+    ("ufus", "^ufus/afus<n><m><sg><ann>$"),
+    ("ifassn", "^ifassn/afus<n><m><pl><free>$"),
+    ("tigmmi", "^tigmmi/tigmmi<n><f><sg><free>$"),
+    ("tgmmi", "^tgmmi/tigmmi<n><f><sg><ann>$"),
+]
+
+DISAM_TESTS = [
+    ("ar tigmmi", "ar<pr>", "ar<prt><impf>"),
+]
+
+def run_pipe(mode, text):
+    r = subprocess.run(
+        ["apertium", "-d", ".", mode],
+        input=text + "\n",
+        text=True,
+        capture_output=True,
+        check=True,
+    )
+    return r.stdout.strip()
+
+def main():
+    failed = 0
+    for form, expected in MORPH_TESTS:
+        out = run_pipe("shi-morph", form)
+        clean = out.replace("^./.<sent>$", "").strip()
+        if clean != expected:
+            print(f"FAIL morph [{form}]: got {clean!r}, expected {expected!r}")
+            failed += 1
+
+    for phrase, must_have, must_not_have in DISAM_TESTS:
+        out = run_pipe("shi-disam", phrase)
+        if must_have not in out or must_not_have in out:
+            print(f"FAIL disam [{phrase}]: got {out!r}")
+            failed += 1
+
+    total = len(MORPH_TESTS) + len(DISAM_TESTS)
+    print(f"tests/run.py: {total - failed}/{total} passed")
+    sys.exit(1 if failed else 0)
+
+if __name__ == "__main__":
+    main()

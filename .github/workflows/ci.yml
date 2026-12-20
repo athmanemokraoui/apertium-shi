@@ -37,3 +37,6 @@ jobs:
           print("Contrôle UTF-8 NFC et faux-amis : OK")
           EOF
           ls -la modes/
+
+      - name: Run regression tests
+        run: python3 tests/run.py
