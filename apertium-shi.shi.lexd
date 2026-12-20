@@ -77,6 +77,8 @@ nttnti<prn><pers><p3><pl><f>:nttnti      # they (m.pl)
 LEXICON Nouns
 # Verified Tashelhit core nouns (EL=<free>, EA=<ann>), order: <gen><nb><state>
 # Sources: Wiktionary/Kaikki, IRCAM, Bensoukas (Asinag no 10)
+tizi<n><f><sg><free>:tizi
+ass<n><m><sg><free>:ass
 argaz<n><m><sg><free>:argaz
 argaz<n><m><sg><ann>:urgaz
 argaz<n><m><pl><free>:irgazn
@@ -92,6 +94,9 @@ tigmmi<n><f><sg><ann>:tgmmi
 LEXICON Verbs
 # Verified Tashelhit core verb forms (order: <tense><pers><nb><gen>)
 # Sources: IRCAM (nouvel-gram-amazigh.pdf), de.wikipedia.org/wiki/Taschelhit, Tatoeba shi
+g<vblex><past><p3><pl><m>:gan
+g<vblex><past><ptcp>:igan
+ili<vblex><past><ptcp>:illan
 ili<vblex><prs><p3><sg><m>:yili
 ili<vblex><past><p3><sg><m>:illa
 ili<vblex><past><p3><sg><f>:tlla
@@ -114,6 +119,7 @@ g<vblex><past><p2><sg>:tgit
 skr<vblex><past><p1><sg>:skrɣ
 
 LEXICON Subordinators
+mas<prn><itg>:mas
 is<cnjsub>:is
 iɣ<cnjsub>:iɣ
 ma<prn><itg>:ma
@@ -139,6 +145,8 @@ nns<prn><px><p3><sg>:nns
 nnm<prn><px><p2><sg><f>:nnm
 
 LEXICON Adverbs
+daɣ<adv>:daɣ
+yad<adv>:yad
 bahra<adv>:bahra
 sul<adv>:sul
 ɣid<adv>:ɣid
