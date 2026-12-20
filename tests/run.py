@@ -108,6 +108,12 @@ MORPH_TESTS = [
     ("aylliɣ", "^aylliɣ/aylliɣ<cnjsub>$"),
     ("zun", "^zun/zun<pr>$"),
     ("ka", "^ka/ka<adv>$"),
+    # Batch 6: crossing 100 regression tests
+    ("tn", "^tn/tn<prn><obj><p3><pl><m>$"),
+    ("ini", "^ini/ini<vblex><imp><p2><sg>$"),
+    ("ufiɣ", "^ufiɣ/af<vblex><past><p1><sg>$"),
+    ("uggar", "^uggar/uggar<adv>$"),
+    ("manwa", "^manwa/manwa<prn><itg><m><sg>$"),
 ]
 
 DISAM_TESTS = [
