@@ -38,3 +38,7 @@ cnjsub	pos	subordinating conjunction
 dem	pron	demonstrative
 ind	pron	indefinite
 itg	pron	interrogative
+np	pos	proper noun
+ant	np	anthroponym (person name)
+rel	pron	relative
+voc	prt	vocative particle
