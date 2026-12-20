@@ -27,10 +27,10 @@ Particles
 Prepositions
 
 LEXICON Particles
-ur<part><neg>:ur   # negation (no postverbal neg2 in Tashelhit)
-ad<part><irr>:ad   # irrealis / aorist preverb
-rad<part><fut>:rad # future preverb (Chaker 1997)
-ar<part><impf>:ar  # durative / imperfective preverb
+ur<prt><neg>:ur   # negation (no postverbal neg2 in Tashelhit)
+ad<prt><irr>:ad   # irrealis / aorist preverb
+rad<prt><fut>:rad # future preverb (Chaker 1997)
+ar<prt><impf>:ar  # durative / imperfective preverb
 
 LEXICON Prepositions
 d<pr>:d            # with, in the company of
@@ -45,3 +45,18 @@ nnig<pr>:nnig      # on top of
 s<pr>:s            # with, by means of / to
 zɣ<pr>:zɣ          # from
 ar<pr>:ar          # until
+
+# Independent personal pronouns (Peace Corps Tashlheet 2007/2011)
+PATTERNS
+PersonalPronouns
+
+LEXICON PersonalPronouns
+nkki<prn><pers><p1><sg>:nkki         # I
+kyyi<prn><pers><p2><sg><m>:kyyi      # you (m.sg)
+kmmi<prn><pers><p2><sg><f>:kmmi      # you (f.sg)
+ntta<prn><pers><p3><sg><m>:ntta      # he
+nttat<prn><pers><p3><sg><f>:nttat    # she
+nkni<prn><pers><p1><pl>:nkni         # we
+knni<prn><pers><p2><pl><m>:knni      # you (m.pl)
+knninti<prn><pers><p2><pl><f>:knninti # you (f.pl)
+ntni<prn><pers><p3><pl><m>:ntni      # they (m.pl)

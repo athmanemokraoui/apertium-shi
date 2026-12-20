@@ -29,3 +29,6 @@ px	clitic	possessive suffix
 dir	clitic	directional clitic
 prox	deixis	proximal (-d)
 dist	deixis	distal (-n / -nni)
+pers	prn	independent personal pronoun
+irr	mood	irrealis / aorist particle (ad)
+fut	tense	future particle (rad)
