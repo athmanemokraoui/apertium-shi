@@ -95,6 +95,8 @@ tigmmi<n><f><sg><ann>:tgmmi
 LEXICON Verbs
 # Verified Tashelhit core verb forms (order: <tense><pers><nb><gen>)
 # Sources: IRCAM (nouvel-gram-amazigh.pdf), de.wikipedia.org/wiki/Taschelhit, Tatoeba shi
+ini<vblex><imp><p2><sg>:ini
+af<vblex><past><p1><sg>:ufiɣ
 iqqan<vblex><past><p3><sg><m>:iqqan
 skr<vblex><past><p2><sg>:tskrt
 g<vblex><past><p3><pl><m>:gan
@@ -122,6 +124,7 @@ g<vblex><past><p2><sg>:tgit
 skr<vblex><past><p1><sg>:skrɣ
 
 LEXICON Subordinators
+manwa<prn><itg><m><sg>:manwa
 aylliɣ<cnjsub>:aylliɣ
 mas<prn><itg>:mas
 is<cnjsub>:is
@@ -149,6 +152,7 @@ nns<prn><px><p3><sg>:nns
 nnm<prn><px><p2><sg><f>:nnm
 
 LEXICON Adverbs
+uggar<adv>:uggar
 ka<adv>:ka
 daɣ<adv>:daɣ
 yad<adv>:yad
@@ -162,6 +166,7 @@ nit<adv>:nit
 
 LEXICON Clitics
 # Direct object clitics (<obj>)
+tn<prn><obj><p3><pl><m>:tn
 t<prn><obj><p3><sg><m>:t
 tt<prn><obj><p3><sg><f>:tt
 k<prn><obj><p2><sg><m>:k
