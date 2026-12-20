@@ -1,0 +1,39 @@
+name: CI apertium-shi
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Apertium nightly
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq curl gnupg ca-certificates build-essential automake autoconf pkg-config python3
+          curl -sS https://apertium.projectjj.com/apt/install-nightly.sh | sudo bash
+          sudo apt-get install -y -qq apertium-all-dev
+
+      - name: Build
+        run: |
+          ./autogen.sh
+          make -j$(nproc)
+
+      - name: Verify UTF-8 NFC and generated modes
+        run: |
+          python3 - << 'EOF'
+          import os, unicodedata
+          for fn in ("apertium-shi.shi.lexd", "apertium-shi.shi.twol", "apertium-shi.shi.rlx"):
+              if os.path.isfile(fn):
+                  txt = open(fn, encoding="utf-8").read()
+                  assert txt == unicodedata.normalize("NFC", txt), f"{fn} n'est pas en UTF-8 NFC"
+                  for bad in ("γ", "ε", "˚", "°"):
+                      assert bad not in txt, f"Caractère interdit {bad!r} dans {fn}"
+          print("Contrôle UTF-8 NFC et faux-amis : OK")
+          EOF
+          ls -la modes/
