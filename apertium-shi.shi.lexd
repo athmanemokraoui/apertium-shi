@@ -5,6 +5,8 @@
 #   Negation:        <pret_neg> (negative preterite) vs <neg> (negation particle/pp)
 
 PATTERNS
+Clitics
+Directionals
 Subordinators
 Determiners
 Numerals
@@ -134,3 +136,18 @@ sul<adv>:sul
 yadlli<adv>:yadlli
 jju<adv>:jju
 nit<adv>:nit
+
+LEXICON Clitics
+# Direct object clitics (<obj>)
+t<prn><obj><p3><sg><m>:t
+tt<prn><obj><p3><sg><f>:tt
+k<prn><obj><p2><sg><m>:k
+# Indirect object clitics (<iobj>)
+iyi<prn><iobj><p1><sg>:iyi
+ak<prn><iobj><p2><sg><m>:ak
+as<prn><iobj><p3><sg>:as
+aɣ<prn><iobj><p1><pl>:aɣ
+
+LEXICON Directionals
+inn<prt><dir><dist>:inn
+nn<prt><dir><dist>:nn
