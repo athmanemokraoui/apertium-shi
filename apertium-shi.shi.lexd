@@ -18,3 +18,30 @@ LEXICON Punctuation
 )<rpar>:)
 «<lquot>:«
 »<rquot>:»
+
+# --- Verified closed classes (shi_Latn, UTF-8 NFC) ---
+# Sources: van den Boogert (1997:284), Alderete et al. (2015), Mettouchi (LLACAN)
+
+PATTERNS
+Particles
+Prepositions
+
+LEXICON Particles
+ur<part><neg>:ur   # negation (no postverbal neg2 in Tashelhit)
+ad<part><irr>:ad   # irrealis / aorist preverb
+rad<part><fut>:rad # future preverb (Chaker 1997)
+ar<part><impf>:ar  # durative / imperfective preverb
+
+LEXICON Prepositions
+d<pr>:d            # with, in the company of
+dar<pr>:dar        # at, by
+ddu<pr>:ddu        # beneath, under
+f<pr>:f            # on, because of
+gr<pr>:gr          # between
+ɣ<pr>:ɣ            # in
+i<pr>:i            # for, to
+n<pr>:n            # of
+nnig<pr>:nnig      # on top of
+s<pr>:s            # with, by means of / to
+zɣ<pr>:zɣ          # from
+ar<pr>:ar          # until
