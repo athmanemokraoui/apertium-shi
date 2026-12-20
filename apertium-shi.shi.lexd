@@ -5,6 +5,7 @@
 #   Negation:        <pret_neg> (negative preterite) vs <neg> (negation particle/pp)
 
 PATTERNS
+ProperNouns
 Clitics
 Directionals
 Subordinators
@@ -36,6 +37,8 @@ Particles
 Prepositions
 
 LEXICON Particles
+a<prt><voc>:a
+id<prt><pl>:id
 ur<prt><neg>:ur   # negation (no postverbal neg2 in Tashelhit)
 ad<prt><irr>:ad   # irrealis / aorist preverb
 rad<prt><fut>:rad # future preverb (Chaker 1997)
@@ -105,6 +108,10 @@ ini<vblex><past><p3><sg><m>:inna
 ssn<vblex><past><p1><sg>:ssnɣ
 skr<vblex><past><p3><sg><m>:iskr
 kk<vblex><past><p3><sg><m>:ikka
+iri<vblex><past><p2><sg>:trit
+iri<vblex><past><p3><sg><m>:ira
+g<vblex><past><p2><sg>:tgit
+skr<vblex><past><p1><sg>:skrɣ
 
 LEXICON Subordinators
 is<cnjsub>:is
@@ -114,10 +121,12 @@ mad<prn><itg>:mad
 mani<prn><itg>:mani
 mayad<prn><dem><prox>:mayad
 mayann<prn><dem><dist>:mayann
+lli<prn><rel>:lli
 
 LEXICON Determiners
 kra<det><ind>:kra
 akkʷ<det><ind>:akkʷ
+ann<det><dem><dist>:ann
 
 LEXICON Numerals
 yan<num><m><sg>:yan
@@ -127,6 +136,7 @@ LEXICON Possessives
 inu<prn><px><p1><sg>:inu
 nnk<prn><px><p2><sg><m>:nnk
 nns<prn><px><p3><sg>:nns
+nnm<prn><px><p2><sg><f>:nnm
 
 LEXICON Adverbs
 bahra<adv>:bahra
@@ -142,6 +152,7 @@ LEXICON Clitics
 t<prn><obj><p3><sg><m>:t
 tt<prn><obj><p3><sg><f>:tt
 k<prn><obj><p2><sg><m>:k
+km<prn><obj><p2><sg><f>:km
 # Indirect object clitics (<iobj>)
 iyi<prn><iobj><p1><sg>:iyi
 ak<prn><iobj><p2><sg><m>:ak
@@ -151,3 +162,10 @@ aɣ<prn><iobj><p1><pl>:aɣ
 LEXICON Directionals
 inn<prt><dir><dist>:inn
 nn<prt><dir><dist>:nn
+
+LEXICON ProperNouns
+Ṭum<np><ant><m><sg>:Ṭum
+Tom<np><ant><m><sg>:Tom
+Mari<np><ant><f><sg>:Mari
+Sami<np><ant><m><sg>:Sami
+Mary<np><ant><f><sg>:Mary

@@ -80,6 +80,19 @@ MORPH_TESTS = [
     ("aɣ", "^aɣ/aɣ<prn><iobj><p1><pl>$"),
     ("inn", "^inn/inn<prt><dir><dist>$"),
     ("nn", "^nn/nn<prt><dir><dist>$"),
+    # Batch 3: top 20 closed-class, verbs, and proper nouns
+    ("trit", "^trit/iri<vblex><past><p2><sg>$"),
+    ("ira", "^ira/iri<vblex><past><p3><sg><m>$"),
+    ("tgit", "^tgit/g<vblex><past><p2><sg>$"),
+    ("skrɣ", "^skrɣ/skr<vblex><past><p1><sg>$"),
+    ("nnm", "^nnm/nnm<prn><px><p2><sg><f>$"),
+    ("km", "^km/km<prn><obj><p2><sg><f>$"),
+    ("lli", "^lli/lli<prn><rel>$"),
+    ("ann", "^ann/ann<det><dem><dist>$"),
+    ("a", "^a/a<prt><voc>$"),
+    ("id", "^id/id<prt><pl>$"),
+    ("Tom", "^Tom/Tom<np><ant><m><sg>$"),
+    ("Mari", "^Mari/Mari<np><ant><f><sg>$"),
 ]
 
 DISAM_TESTS = [
