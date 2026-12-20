@@ -70,6 +70,16 @@ MORPH_TESTS = [
     ("ssnɣ", "^ssnɣ/ssn<vblex><past><p1><sg>$"),
     ("iskr", "^iskr/skr<vblex><past><p3><sg><m>$"),
     ("ikka", "^ikka/kk<vblex><past><p3><sg><m>$"),
+    # Batch 2: clitics + directionals
+    ("t", "^t/t<prn><obj><p3><sg><m>$"),
+    ("tt", "^tt/tt<prn><obj><p3><sg><f>$"),
+    ("k", "^k/k<prn><obj><p2><sg><m>$"),
+    ("iyi", "^iyi/iyi<prn><iobj><p1><sg>$"),
+    ("ak", "^ak/ak<prn><iobj><p2><sg><m>$"),
+    ("as", "^as/as<prn><iobj><p3><sg>$"),
+    ("aɣ", "^aɣ/aɣ<prn><iobj><p1><pl>$"),
+    ("inn", "^inn/inn<prt><dir><dist>$"),
+    ("nn", "^nn/nn<prt><dir><dist>$"),
 ]
 
 DISAM_TESTS = [
