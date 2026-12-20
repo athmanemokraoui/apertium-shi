@@ -43,10 +43,20 @@ MORPH_TESTS = [
     ("ifassn", "^ifassn/afus<n><m><pl><free>$"),
     ("tigmmi", "^tigmmi/tigmmi<n><f><sg><free>$"),
     ("tgmmi", "^tgmmi/tigmmi<n><f><sg><ann>$"),
+    # Core verbs (verified)
+    ("yili", "^yili/ili<vblex><prs><p3><sg><m>$"),
+    ("illa", "^illa/ili<vblex><past><p3><sg><m>$"),
+    ("tlla", "^tlla/ili<vblex><past><p3><sg><f>$"),
+    ("lliɣ", "^lliɣ/ili<vblex><past><p1><sg>$"),
+    ("illi", "^illi/ili<vblex><pret_neg><p3><sg><m>$"),
+    ("ittddu", "^ittddu/ddu<vblex><impf><p3><sg><m>$"),
+    ("ittini", "^ittini/ini<vblex><impf><p3><sg><m>$"),
 ]
 
 DISAM_TESTS = [
     ("ar tigmmi", "ar<pr>", "ar<prt><impf>"),
+    ("ar ittddu", "ar<prt><impf>", "ar<pr>"),
+    ("ar ittini", "ar<prt><impf>", "ar<pr>"),
 ]
 
 def run_pipe(mode, text):

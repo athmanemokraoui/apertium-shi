@@ -5,6 +5,7 @@
 #   Negation:        <pret_neg> (negative preterite) vs <neg> (negation particle/pp)
 
 PATTERNS
+Verbs
 Nouns
 Punctuation
 
@@ -77,3 +78,14 @@ afus<n><m><sg><ann>:ufus
 afus<n><m><pl><free>:ifassn
 tigmmi<n><f><sg><free>:tigmmi
 tigmmi<n><f><sg><ann>:tgmmi
+
+LEXICON Verbs
+# Verified Tashelhit core verb forms (order: <tense><pers><nb><gen>)
+# Sources: IRCAM (nouvel-gram-amazigh.pdf), de.wikipedia.org/wiki/Taschelhit, Tatoeba shi
+ili<vblex><prs><p3><sg><m>:yili
+ili<vblex><past><p3><sg><m>:illa
+ili<vblex><past><p3><sg><f>:tlla
+ili<vblex><past><p1><sg>:lliɣ
+ili<vblex><pret_neg><p3><sg><m>:illi
+ddu<vblex><impf><p3><sg><m>:ittddu
+ini<vblex><impf><p3><sg><m>:ittini
