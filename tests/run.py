@@ -51,6 +51,25 @@ MORPH_TESTS = [
     ("illi", "^illi/ili<vblex><pret_neg><p3><sg><m>$"),
     ("ittddu", "^ittddu/ddu<vblex><impf><p3><sg><m>$"),
     ("ittini", "^ittini/ini<vblex><impf><p3><sg><m>$"),
+    # Batch 1: top closed-class + core verbs
+    ("is", "^is/is<cnjsub>$"),
+    ("iɣ", "^iɣ/iɣ<cnjsub>$"),
+    ("yan", "^yan/yan<num><m><sg>$"),
+    ("yat", "^yat/yat<num><f><sg>$"),
+    ("kra", "^kra/kra<det><ind>$"),
+    ("inu", "^inu/inu<prn><px><p1><sg>$"),
+    ("nnk", "^nnk/nnk<prn><px><p2><sg><m>$"),
+    ("nns", "^nns/nns<prn><px><p3><sg>$"),
+    ("bahra", "^bahra/bahra<adv>$"),
+    ("iga", "^iga/g<vblex><past><p3><sg><m>$"),
+    ("tga", "^tga/g<vblex><past><p3><sg><f>$"),
+    ("giɣ", "^giɣ/g<vblex><past><p1><sg>$"),
+    ("riɣ", "^riɣ/iri<vblex><past><p1><sg>$"),
+    ("nniɣ", "^nniɣ/ini<vblex><past><p1><sg>$"),
+    ("inna", "^inna/ini<vblex><past><p3><sg><m>$"),
+    ("ssnɣ", "^ssnɣ/ssn<vblex><past><p1><sg>$"),
+    ("iskr", "^iskr/skr<vblex><past><p3><sg><m>$"),
+    ("ikka", "^ikka/kk<vblex><past><p3><sg><m>$"),
 ]
 
 DISAM_TESTS = [

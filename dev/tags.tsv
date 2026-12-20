@@ -32,3 +32,9 @@ dist	deixis	distal (-n / -nni)
 pers	prn	independent personal pronoun
 irr	mood	irrealis / aorist particle (ad)
 fut	tense	future particle (rad)
+det	pos	determiner
+num	pos	numeral
+cnjsub	pos	subordinating conjunction
+dem	pron	demonstrative
+ind	pron	indefinite
+itg	pron	interrogative

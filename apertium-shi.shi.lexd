@@ -5,6 +5,11 @@
 #   Negation:        <pret_neg> (negative preterite) vs <neg> (negation particle/pp)
 
 PATTERNS
+Subordinators
+Determiners
+Numerals
+Possessives
+Adverbs
 Verbs
 Nouns
 Punctuation
@@ -89,3 +94,43 @@ ili<vblex><past><p1><sg>:lliɣ
 ili<vblex><pret_neg><p3><sg><m>:illi
 ddu<vblex><impf><p3><sg><m>:ittddu
 ini<vblex><impf><p3><sg><m>:ittini
+g<vblex><past><p3><sg><m>:iga
+g<vblex><past><p3><sg><f>:tga
+g<vblex><past><p1><sg>:giɣ
+iri<vblex><past><p1><sg>:riɣ
+ini<vblex><past><p1><sg>:nniɣ
+ini<vblex><past><p3><sg><m>:inna
+ssn<vblex><past><p1><sg>:ssnɣ
+skr<vblex><past><p3><sg><m>:iskr
+kk<vblex><past><p3><sg><m>:ikka
+
+LEXICON Subordinators
+is<cnjsub>:is
+iɣ<cnjsub>:iɣ
+ma<prn><itg>:ma
+mad<prn><itg>:mad
+mani<prn><itg>:mani
+mayad<prn><dem><prox>:mayad
+mayann<prn><dem><dist>:mayann
+
+LEXICON Determiners
+kra<det><ind>:kra
+akkʷ<det><ind>:akkʷ
+
+LEXICON Numerals
+yan<num><m><sg>:yan
+yat<num><f><sg>:yat
+
+LEXICON Possessives
+inu<prn><px><p1><sg>:inu
+nnk<prn><px><p2><sg><m>:nnk
+nns<prn><px><p3><sg>:nns
+
+LEXICON Adverbs
+bahra<adv>:bahra
+sul<adv>:sul
+ɣid<adv>:ɣid
+ɣinn<adv>:ɣinn
+yadlli<adv>:yadlli
+jju<adv>:jju
+nit<adv>:nit
